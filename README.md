@@ -10,7 +10,7 @@ Interested in building and assessing **secure AI systems**, with a focus on AI/L
 
 - **Cybersecurity:** Application Security | Web/API Security | Cloud Security | IAM | Threat Modeling | Risk Assessment
 - **AI/ML:** Python | Scikit-learn | TensorFlow | PyTorch | NLP | Transformers | LLMs | RAG
-- **Cloud & DevOps:** AWS | Docker | Git | CI/CD | Cloud Security
+- **Cloud :** AWS | Docker | Git | Cloud Security
 - **AI Security:** LLM Security | Prompt Injection | RAG Security | AI Risk | AI Governance
 
 ### Selected Projects
